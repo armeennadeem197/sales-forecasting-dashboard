@@ -20,7 +20,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(BASE_DIR, "random_forest_sales_model.pkl")
 FEATURE_PATH = os.path.join(BASE_DIR, "feature_columns.pkl")
 INFO_PATH = os.path.join(BASE_DIR, "model_info.pkl")
-DATA_PATH = os.path.join(BASE_DIR, "sales_forecasting_cleaned.csv")
+DATA_PATH = os.path.join(BASE_DIR, "sales_forecasting_cleaned.csv.gz")
 
 # =========================================================
 # PROFESSIONAL DARK ANALYTICS THEME
